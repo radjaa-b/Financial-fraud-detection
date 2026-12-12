@@ -221,3 +221,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# Financial Fraud Detection - Project Rules
+# ==========================================
+
+# Datasets
+/data/raw/*
+/data/interim/*
+/data/processed/*
+
+# Trained model artifacts
+/models/*
+
+# Preserve directory structure
+!/data/raw/.gitkeep
+!/data/interim/.gitkeep
+!/data/processed/.gitkeep
+!/models/.gitkeep
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
